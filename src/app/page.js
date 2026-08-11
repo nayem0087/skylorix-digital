@@ -3,6 +3,7 @@ import CaseStudies from "@/components/CaseStudies";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import StatsSection from "@/components/StatsSection";
+import WhyChooseUs from "@/components/WhyChooseUs";
 import Image from "next/image";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
         <About/>
         <CaseStudies/>
         <StatsSection/>
+        <WhyChooseUs/>
     </div>
   );
 }
