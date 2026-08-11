@@ -1,8 +1,10 @@
 import About from "@/components/About";
 import CaseStudies from "@/components/CaseStudies";
+import ContactSection from "@/components/ContactSection";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import StatsSection from "@/components/StatsSection";
+import Testimonials from "@/components/Testimonials";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import WorkProcess from "@/components/WorkProcess";
 import Image from "next/image";
@@ -15,8 +17,10 @@ export default function Home() {
         <About/>
         <CaseStudies/>
         <StatsSection/>
+        <ContactSection/> 
         <WhyChooseUs/>
         <WorkProcess/>
+        <Testimonials/>
     </div>
   );
 }
