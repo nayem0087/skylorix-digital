@@ -6,6 +6,7 @@ import Services from "@/components/Services";
 import StatsSection from "@/components/StatsSection";
 import Testimonials from "@/components/Testimonials";
 import WhyChooseUs from "@/components/WhyChooseUs";
+import WhyDifferent from "@/components/WhyDifferent";
 import WorkProcess from "@/components/WorkProcess";
 import Image from "next/image";
 
@@ -13,8 +14,9 @@ export default function Home() {
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
         <Hero/>
-        <Services/>
         <About/>
+        <Services/>
+        <WhyDifferent/>
         <CaseStudies/>
         <StatsSection/>
         <ContactSection/> 

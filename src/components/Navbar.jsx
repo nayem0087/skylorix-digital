@@ -4,7 +4,6 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Menu, X, Sun, Moon } from 'lucide-react';
-// Uporer logo image-ti tomar 'public' folder-e 'logo.png' name-e save kore nibe
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -44,7 +43,7 @@ const Navbar = () => {
               <div className="relative w-10 h-10 overflow-hidden rounded-xl shadow-md">
                 <Image 
                   src="/logo.jpg" 
-                  alt="Skylorix Digital Logo" 
+                  alt="Saven Solution Logo" 
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-300"
                 />
@@ -59,9 +58,10 @@ const Navbar = () => {
           <div className="hidden md:flex space-x-8 items-center">
             {[
               { name: 'Home', href: '/' },
-              { name: 'Services', href: '#services' },
               { name: 'About', href: '#about' },
-              { name: 'Case Studies', href: '#case-studies' },
+              { name: 'Services', href: '#services' },
+              { name: 'Team', href: '#team' },
+              { name: 'Portfolio', href: '#portfolio' },
             ].map((item) => (
               <Link key={item.name} href={item.href} className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 font-medium transition-colors">
                 {item.name}
@@ -78,8 +78,8 @@ const Navbar = () => {
             </button>
 
             {/* CTA Button */}
-            <Link href="#contact" className="bg-blue-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-700 transition-all shadow-lg shadow-blue-500/20">
-              Book a Call
+            <Link href="#contact" className="bg-blue-600 text-white px-6 py-2.5 rounded-xl font-semibold hover:bg-blue-700 transition-all shadow-lg shadow-blue-500/20">
+              Contact Now
             </Link>
           </div>
 
@@ -106,9 +106,10 @@ const Navbar = () => {
           <div className="px-4 pt-4 pb-6 space-y-2">
             {[
               { name: 'Home', href: '/' },
-              { name: 'Services', href: '#services' },
               { name: 'About', href: '#about' },
-              { name: 'Case Studies', href: '#case-studies' },
+              { name: 'Services', href: '#services' },
+              { name: 'Team', href: '#team' },
+              { name: 'Portfolio', href: '#portfolio' },
             ].map((item) => (
               <Link 
                 key={item.name} 
@@ -125,7 +126,7 @@ const Navbar = () => {
                 onClick={() => setIsOpen(false)}
                 className="block w-full text-center bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 shadow-md"
               >
-                Book a Call
+                Contact Now
               </Link>
             </div>
           </div>
