@@ -4,6 +4,7 @@ import ContactSection from "@/components/ContactSection";
 import Hero from "@/components/Hero";
 import ProcessSection from "@/components/Process";
 import Services from "@/components/Services";
+import ServicesPillarsSection from "@/components/ServicesPillars";
 import StatsSection from "@/components/StatsSection";
 import Testimonials from "@/components/Testimonials";
 import WhyChooseUs from "@/components/WhyChooseUs";
@@ -19,6 +20,7 @@ export default function Home() {
         <Services/>
         <WhyDifferent/>
         <ProcessSection/>
+        <ServicesPillarsSection/>
         <CaseStudies/>
         <StatsSection/>
         <ContactSection/> 
