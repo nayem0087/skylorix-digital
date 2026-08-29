@@ -71,9 +71,9 @@ const packagesList = [
   },
 ];
 
-const ServicePackages = () => {
+const Services = () => {
   return (
-    <section id="packages" className="py-16 bg-gray-50 dark:bg-gray-900/50 transition-colors duration-300 overflow-hidden">
+    <section id="services" className="py-16 bg-gray-50 dark:bg-gray-900/50 transition-colors duration-300 overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -205,4 +205,4 @@ const ServicePackages = () => {
   );
 };
 
-export default ServicePackages;
+export default Services;

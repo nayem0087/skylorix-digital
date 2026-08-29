@@ -33,17 +33,27 @@ const Navbar = () => {
 
   if (!mounted) return null; // Prevent server/client mismatch during SSR
 
+  // Navigation Links Data
+  const navLinks = [
+    { name: 'Home', href: '/' },
+    { name: 'About', href: '#about' },
+    { name: 'Services', href: '#services' },
+    { name: 'Team', href: '#team' },
+    { name: 'Portfolio', href: '#portfolio' },
+  ];
+
   return (
     <nav className="fixed w-full z-50 bg-white/80 dark:bg-gray-900/85 backdrop-blur-md shadow-sm dark:shadow-gray-800 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-20 items-center">
+          
           {/* Logo with Image & Name */}
           <div className="flex-shrink-0 flex items-center">
             <Link href="/" className="flex items-center gap-3 group">
               <div className="relative w-10 h-10 overflow-hidden rounded-xl shadow-md">
                 <Image 
                   src="/logo.jpg" 
-                  alt="Saven Solution Logo" 
+                  alt="Skylorix Digital Logo" 
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-300"
                 />
@@ -54,16 +64,14 @@ const Navbar = () => {
             </Link>
           </div>
 
-          {/* Desktop Menu */}
+          {/* Desktop Menu Links */}
           <div className="hidden md:flex space-x-8 items-center">
-            {[
-              { name: 'Home', href: '/' },
-              { name: 'About', href: '#about' },
-              { name: 'Services', href: '#services' },
-              { name: 'Team', href: '#team' },
-              { name: 'Portfolio', href: '#portfolio' },
-            ].map((item) => (
-              <Link key={item.name} href={item.href} className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 font-medium transition-colors">
+            {navLinks.map((item) => (
+              <Link 
+                key={item.name} 
+                href={item.href} 
+                className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 font-medium transition-colors"
+              >
                 {item.name}
               </Link>
             ))}
@@ -78,7 +86,10 @@ const Navbar = () => {
             </button>
 
             {/* CTA Button */}
-            <Link href="#contact" className="bg-blue-600 text-white px-6 py-2.5 rounded-xl font-semibold hover:bg-blue-700 transition-all shadow-lg shadow-blue-500/20">
+            <Link 
+              href="#contact" 
+              className="bg-blue-600 text-white px-6 py-2.5 rounded-xl font-semibold hover:bg-blue-700 transition-all shadow-lg shadow-blue-500/20"
+            >
               Contact Now
             </Link>
           </div>
@@ -93,24 +104,22 @@ const Navbar = () => {
               {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
             </button>
 
-            <button onClick={toggleMenu} aria-label="Toggle Menu" className="text-gray-700 dark:text-gray-300 focus:outline-none p-1">
+            <button 
+              onClick={toggleMenu} 
+              aria-label="Toggle Menu" 
+              className="text-gray-700 dark:text-gray-300 focus:outline-none p-1"
+            >
               {isOpen ? <X size={28} /> : <Menu size={28} />}
             </button>
           </div>
         </div>
       </div>
 
-      {/* Mobile Menu Dropdown */}
+      {/* Mobile Menu Dropdown with All Route Links */}
       {isOpen && (
         <div className="md:hidden bg-white dark:bg-gray-900 border-t dark:border-gray-800 shadow-xl transition-all">
           <div className="px-4 pt-4 pb-6 space-y-2">
-            {[
-              { name: 'Home', href: '/' },
-              { name: 'About', href: '#about' },
-              { name: 'Services', href: '#services' },
-              { name: 'Team', href: '#team' },
-              { name: 'Portfolio', href: '#portfolio' },
-            ].map((item) => (
+            {navLinks.map((item) => (
               <Link 
                 key={item.name} 
                 href={item.href} 
@@ -120,6 +129,7 @@ const Navbar = () => {
                 {item.name}
               </Link>
             ))}
+            
             <div className="pt-2">
               <Link 
                 href="#contact" 

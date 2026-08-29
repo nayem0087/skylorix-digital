@@ -9,7 +9,7 @@ import StatsSection from "@/components/StatsSection";
 import Testimonials from "@/components/Testimonials";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import WhyDifferent from "@/components/WhyDifferent";
-import WorkProcess from "@/components/WorkProcess";
+// import WorkProcess from "@/components/WorkProcess";
 import Image from "next/image";
 
 export default function Home() {
@@ -25,7 +25,7 @@ export default function Home() {
         <StatsSection/>
         <ContactSection/> 
         <WhyChooseUs/>
-        <WorkProcess/>
+        {/* <WorkProcess/> */}
         <Testimonials/>
     </div>
   );
